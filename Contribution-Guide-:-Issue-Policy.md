@@ -1,31 +1,39 @@
-**Please use the following template while raising an issue:**
+## Please use the following template while raising an issue:
 
-<!--- TITLE --->
-<!--- Provide a general summary of the issue in the Title above -->
+**Title**
 
-- Expected Behavior
-<!--- Tell us what should happen -->
+Provide a general summary of the issue in the Title above
 
-- Current Behavior
-<!--- Tell us what happens instead of the expected behavior -->
+**Expected Behaviour**
 
-- Possible Solution
-<!--- Not obligatory, but suggest a fix/reason for the bug, -->
+Tell us what should happen
 
-- Steps to Reproduce
-<!--- Provide a link to a live example, or an unambiguous set of steps to -->
-<!--- reproduce this bug. Include code to reproduce, if relevant -->
+**Current Behaviour**
 
-- Context (Environment)
-<!--- How has this issue affected you? What are you trying to accomplish? -->
-<!--- Providing context helps us come up with a solution that is most useful in the real world -->
+Tell us what happens instead of the expected behaviour
 
-<!--- Provide a general summary of the issue in the Title above -->
+**Possible Solution**
 
-- Detailed Description
-<!--- Provide a detailed description of the change or addition you are proposing -->
+Not obligatory, but suggest a fix/reason for the bug
 
-- Possible Implementation
-<!--- Not obligatory, but suggest an idea for implementing addition or change -->
+**Steps to Reproduce**
 
-<!--- Add relevant labels for the issues while creating them for easier tracking --->
+Provide a link to a live example, or an unambiguous set of steps to
+reproduce this bug. Include code to reproduce, if relevant
+
+**Context (Environment)**
+
+How has this issue affected you? What are you trying to accomplish?
+Providing context helps us come up with a solution that is most useful in the real world
+
+Provide a general summary of the issue in the Title above
+
+**Detailed Description**
+
+Provide a detailed description of the change or addition you are proposing
+
+**Possible Implementation**
+
+Not obligatory, but suggest an idea for implementing addition or change
+
+**Add relevant labels for the issues while creating them for easier tracking**
