@@ -1,0 +1,2 @@
+Media Hub
+<file_structure details, with short description of the existing files in the code base>
