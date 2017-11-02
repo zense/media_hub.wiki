@@ -1,4 +1,4 @@
-# Things to keep in mind before making your commit :
+## Things to keep in mind before making your commit :
 The purpose of this commit policy is to prevent the commit log of the project from being crowded with numerous trivial commits. Committing without a policy will later make it harder for everyone to keep track of the overall development process, as well as to search and find the point of development to roll back to. Therefore, we strongly recommend you to keep the commits meaningful and concise, rather than trivial and verbose. Also, we are not interested in your debugging process, so please stick to your finished work before attempting to make a pull request. It's fine in whatever policy you choose to follow during your development process, but stick with this one before making a pull request. We recommend at most 3 to 7 commits per pull request to the master branch.
 
 **Good examples:**
