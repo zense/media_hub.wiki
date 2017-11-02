@@ -1,6 +1,4 @@
-## Contributing Guide
-
-We welcome contributions from all contributors, here is a quick guide to get you started.
+## We welcome contributions from all contributors, here is a quick guide to get you started.
 
 **Onboarding**
 
